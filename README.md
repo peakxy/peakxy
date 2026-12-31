@@ -18,10 +18,10 @@
 <table align="center">
   <tr>
     <td align="center"><b>81</b><br/><sub>Stars</sub></td>
-    <td align="center"><b>1,106</b><br/><sub>Commits</sub></td>
+    <td align="center"><b>1,115</b><br/><sub>Commits</sub></td>
     <td align="center"><b>17</b><br/><sub>Pull Requests</sub></td>
     <td align="center"><b>26</b><br/><sub>Issues</sub></td>
-    <td align="center"><b>6</b><br/><sub>Repositories</sub></td>
+    <td align="center"><b>7</b><br/><sub>Repositories</sub></td>
   </tr>
 </table>
 <!-- STATS:END -->
